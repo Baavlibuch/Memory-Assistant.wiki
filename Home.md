@@ -9,3 +9,5 @@ Welcome to the Memory-Assistant wiki!
 [OpenForge](https://openforge.gov.in/projects/MemAth)
 
 [Web Site repository](https://github.com/sharadv245/Memory-Assistant)
+
+~~[GSOC](https://github.com/maniksejwal/Memory-Assistant/wiki/GSoC-Ideas-Page-2019)~~
